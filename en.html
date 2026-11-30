@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yssf67.github.io/e-portfolio/en.html">
   <title>Youssef Allag - Networks and Telecommunications E-portfolio</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <header class="entete-site">
@@ -35,7 +35,7 @@
           <h1>Youssef Allag</h1>
           <p class="sous-titre-accueil">Networks and Telecommunications student</p>
           <p class="introduction-accueil">
-            I am a first-year Networks and Telecommunications student. I am
+            I am a second-year Networks and Telecommunications student. I am
             gradually building skills in networks, systems, software development
             and cybersecurity.
           </p>
@@ -46,7 +46,7 @@
           </div>
           <ul class="chiffres-cles">
             <li><strong>3</strong><span>documented core skills</span></li>
-            <li><strong>7</strong><span>projects supported by evidence</span></li>
+            <li><strong>8</strong><span>projects supported by evidence</span></li>
             <li><strong>Cyber</strong><span>career goal</span></li>
           </ul>
         </div>
@@ -63,7 +63,7 @@
           <p class="accroche">Before starting my Networks and Telecommunications degree, I completed a general baccalaureate with mathematics and computer science specialisations at Lycée Marcel Rudloff in Strasbourg.</p>
           <p>
             During my first year, I worked on network topologies, Debian services,
-            Python data processing, web applications and connected systems.
+            Python data processing, web applications and connected systems. In my second year, I am developing networked applications, including a TCP client/server architecture.
             This portfolio shows the projects through which I developed the
             three core skills of the programme.
           </p>
@@ -72,7 +72,7 @@
           <div class="element-chronologie actuel">
             <span>2025 - present</span>
             <h3>Networks & Telecommunications BTech</h3>
-            <p>Colmar Institute of Technology · first year</p>
+            <p>Colmar Institute of Technology · second year</p>
           </div>
           <div class="element-chronologie">
             <span>Before the degree</span>
@@ -103,6 +103,7 @@
             <li>SAÉ2.01: segmented network and Debian services</li>
             <li>Game library: server deployment</li>
             <li>WebRadio: Wi-Fi connection and diagnostics</li>
+            <li><a href="#sae302">SAÉ3.02: Debian server, VirtualBox and TCP diagnostics</a></li>
           </ul>
           <a href="#reseau">Main project: SAÉ2.01 <span>↗</span></a>
         </article>
@@ -114,6 +115,7 @@
             <li>RJ45 cabling: physical medium and TIA-568B</li>
             <li>WebRadio: Wi-Fi, MQTT and audio streaming</li>
             <li>U17 Road Trip: communication, digital presentation and teamwork</li>
+            <li><a href="#sae302">SAÉ3.02: project scoping and communication between systems</a></li>
           </ul>
           <a href="#cablage">Main project: RJ45 cabling <span>↗</span></a>
         </article>
@@ -126,6 +128,7 @@
             <li>SAÉ1.05: Python, JSON and PyQt</li>
             <li>SAÉ1.04: website architecture</li>
             <li>WebRadio: ESP32 programming</li>
+            <li><a href="#sae302">SAÉ3.02: TCP/JSON application and PySide6</a></li>
           </ul>
           <a href="#ludotheque">Main project: Game library <span>↗</span></a>
         </article>
@@ -138,6 +141,8 @@
         <h2>Projects, skills and evidence</h2>
         <p>Each record presents the context, my contribution, acquired skills, difficulties, progress and supporting evidence.</p>
       </div>
+
+      <div class="sae302-quick"><a class="bouton secondaire" href="#sae302">Explore my latest project · Smart intersection ↗</a></div>
 
       <article id="reseau" class="fiche-projet">
         <header class="entete-fiche">
@@ -310,6 +315,27 @@
             <a href="assets/evidence/road-trip.pdf"><img src="assets/evidence/road-trip-slide.png" alt="Screenshot of the U17 Road Trip slide deck in a PDF viewer"></a>
             <figcaption><strong>Evidence 07.</strong> Complete nine-page slide deck. Click the image to open the PDF.</figcaption>
           </figure>
+        </div>
+      </article>
+      <article id="sae302" class="fiche-projet sae302">
+        <header class="entete-fiche">
+          <div><p class="numero-fiche">Project 08 · SAÉ3.02 · Year 2 · Semester 3 · 2026</p><h3>Smart intersection: developing a networked application</h3></div>
+          <div class="etiquettes-competences"><span>Develop</span><span>Administer</span><span>Connect</span><span>AC23.03</span><span>AC23.05</span></div>
+        </header>
+        <ul class="etiquettes-preuves sae302-tech" aria-label="Technologies"><li>Python</li><li>TCP/IP</li><li>JSONL</li><li>Debian 13</li><li>VirtualBox</li><li>PySide6</li><li>QThread</li><li>MariaDB</li><li>GitHub</li></ul>
+        <div class="grille-fiche">
+          <div class="texte-fiche"><section><h4>Project context</h4><p>In a team of three (Jamais2sans3), we developed a 2D model of a five-branch intersection to simulate ambulance priority. The aim was to compare travel times with and without priority for the same scenario, separating simulation, traffic control and data storage. We narrowed the original concept of multiple 3D intersections to a feasible scope.</p></section><section><h4>My personal contribution</h4><p>I was responsible for network communication, the priority strategy and component integration. Kerem was responsible for the graphical interface and simulation engine; Huy-Ming for scenarios S01–S03, the MariaDB schema and persistence module. My work builds on their modules without claiming authorship of their contributions.</p><ul class="sae302-files"><li><code>serveur_central.py</code><p>TCP server on Debian 13: listens on port 5000, processes messages, validates states and simulation time, handles errors and interruptions, forwards events to the MariaDB persistence module and reads results.</p></li><li><code>priorite_simple.py</code><p>State machine: priority request, amber, all red, east–west green and return to normal traffic. Transitions depend on simulation time, the expected phase and the reported clearance of the central area.</p></li><li><code>client_reseau.py</code><p>Socket connection, JSON serialisation, traffic status messages and application of incoming light commands. The client runs two consecutive trials, without and with priority, on the same scenario.</p></li><li><code>interface_reseau.py</code><p>Adaptation of Kerem’s PySide6 window. QThread keeps network work separate; Qt signals deliver frames, results and errors. Buttons start or interrupt trials without freezing the interface.</p></li></ul></section><section><h4>Architecture and technical choices</h4><div class="sae302-architecture"><div><strong>Windows 11</strong><span>Qt interface + simulation and client</span></div><div><strong>TCP 5000</strong><span>JSON / UTF-8 / one line per message</span></div><div><strong>Debian 13</strong><span>Server + priority controller</span></div><div><strong>MariaDB</strong><span>Scenarios, trials, events and results</span></div></div><p>VirtualBox host-only networking connects the client and server; NAT provides Internet access for installation. TCP provides a reliable ordered byte stream, JSON structures data fields and a newline delimits each message. Windows reports traffic states, Debian decides priority phases in WITH mode, and events are acknowledged after persistence.</p><h4>Priority sequence (typical case)</h4><div class="sae302-flow" aria-label="Priority state sequence"><span>NORMAL</span><span>ORANGE</span><span>ROUGE</span><span>PRIORITE</span><span>RETOUR_ORANGE</span><span>RETOUR_ROUGE</span><span>NORMAL</span></div><p>East–west green requires the minimum all-red duration and a cleared central area as reported by the model. If the east–west lights are already green, priority can begin directly.</p><details class="sae302-code"><summary>Source excerpt: sending and receiving JSON over TCP</summary><p>Excerpt from Liaison.envoyer() in client_reseau.py: encoding, framing, response parsing and error propagation.</p><pre><code>texte = json.dumps(message, ensure_ascii=False, allow_nan=False) + &#x27;\n&#x27;
+self.sock.sendall(texte.encode(&#x27;utf-8&#x27;))
+
+reponse = self.fichier.readline()
+if not reponse:
+    raise ConnectionError(&#x27;Le serveur Debian a fermé la connexion.&#x27;)
+
+donnees = json.loads(reponse)
+if donnees.get(&#x27;type&#x27;) == &#x27;error&#x27;:
+    raise ValueError(&#x27;Erreur du serveur : &#x27; + donnees.get(&#x27;message&#x27;, &#x27;inconnue&#x27;))
+return donnees</code></pre></details></section><section><h4>Tests and results</h4><p>Reference screenshots from 15 November 2026 show TCP comparisons of all three scenarios, the S01 result in the interface and trials recorded in MariaDB, including an interrupted trial. The gain is the WITHOUT duration minus the WITH duration.</p><div class="sae302-table-wrap"><table class="sae302-table"><caption>Reference results in simulated seconds</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Without</th><th scope="col">With</th><th scope="col">Gain</th></tr></thead><tbody><tr><th scope="row">S01 · Ambulance alone</th><td>20.60</td><td>13.40</td><td>7.20</td></tr><tr><th scope="row">S02 · Crossing traffic</th><td>23.60</td><td>14.00</td><td>9.60</td></tr><tr><th scope="row">S03 · Vehicle queue</th><td>24.95</td><td>17.75</td><td>7.20</td></tr></tbody></table></div><p>The three automated tests in tests_data/test_tcp_youssef.py cover S01, S02 and S03 using an actual local TCP server and a temporary SQLite database. They passed when rerun during this portfolio update. The test_erreurs_tcp.py script also provides manual checks: ping/pong, unknown message type, scenario S99, malformed JSON and reconnection. These local tests do not replace full validation on the demonstration computers.</p></section><section class="acquisition"><h4>Skills acquired</h4><p><strong>AC23.03 — Use a network protocol to develop a client/server application.</strong> TCP, sockets, JSONL, message types and server responses.</p><p><strong>AC23.05 — Access data from an application.</strong> My server uses Huy-Ming’s persistence module to record events and retrieve durations; the interface displays the results.</p><p><strong>AC23.04 — Install and administer a data management system.</strong> I worked on the Debian MariaDB deployment, application account and private configuration, without claiming responsibility for the database schema.</p><p><strong>AC21.06 — Work in a team.</strong> Module integration, GitHub coordination, documentation and resolving incompatibilities.</p><p><strong>AC22.05 — Question a Networks and Telecommunications specification.</strong> Scope adjustment, private networking and separation of responsibilities.</p><p><a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf" target="_blank" rel="noopener noreferrer">National BUT R&amp;T competency framework (French) ↗</a></p></section><section class="reflexion"><h4>Difficulties, method and progress</h4><p>The main challenge was connecting components developed in parallel. I learned to distinguish IP or TCP port problems from MariaDB configuration issues. I checked connectivity (ipconfig, ip -br a, ping and Test-NetConnection), the listening server, then messages and SQL persistence. Separating modules and using exceptions made diagnostics easier. I also worked on an installation and troubleshooting guide for reproducing the Windows/Debian setup.</p></section><section><h4>Limitations and future work</h4><p>The model remains educational: one client is handled at a time, clearance detection is approximate, and network authentication and TLS encryption are not implemented. Measured seconds are simulated, not real-world travel time savings. Future improvements include more integration tests, authentication and encrypted traffic.</p></section><section><h4>Use of AI</h4><p>I used ChatGPT to help propose and understand code, troubleshoot errors and prepare documentation. Suggestions needed adaptation and verification; I do not present AI-assisted code as work produced entirely without AI. This is consistent with the team’s AI-use statement.</p></section></div>
+          <div class="sae302-evidence"><figure class="carte-preuve paysage"><a href="assets/evidence/sae302-interface-reseau.png"><img loading="lazy" src="assets/evidence/sae302-interface-reseau.png" alt="Network interface, scenario S01 (15 Nov 2026). The event log shows server commands and a 7.20 s gain. Kerem’s graphics and engine, my network integration. Lab IP redacted."></a><figcaption><strong>Evidence 08A.</strong> Network interface, scenario S01 (15 Nov 2026). The event log shows server commands and a 7.20 s gain. Kerem’s graphics and engine, my network integration. Lab IP redacted.</figcaption></figure><figure class="carte-preuve paysage"><a href="assets/evidence/sae302-resultats-tcp.png"><img loading="lazy" src="assets/evidence/sae302-resultats-tcp.png" alt="Windows console: S01–S03 results and traffic light commands returned by Debian (15 Nov 2026)."></a><figcaption><strong>Evidence 08B.</strong> Windows console: S01–S03 results and traffic light commands returned by Debian (15 Nov 2026).</figcaption></figure><figure class="carte-preuve paysage"><a href="assets/evidence/sae302-mariadb.png"><img loading="lazy" src="assets/evidence/sae302-mariadb.png" alt="SQL check: recorded trial modes, statuses and durations (15 Nov 2026). Schema developed by Huy-Ming."></a><figcaption><strong>Evidence 08C.</strong> SQL check: recorded trial modes, statuses and durations (15 Nov 2026). Schema developed by Huy-Ming.</figcaption></figure><div class="preuves-liees"><a href="https://github.com/KeremRT/sae302_jamais2sans3" target="_blank" rel="noopener noreferrer">Team GitHub repository ↗</a></div></div>
         </div>
       </article>
     </section>

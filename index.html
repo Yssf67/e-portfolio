@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yssf67.github.io/e-portfolio/">
   <title>Youssef Allag - E-portfolio Réseaux et Télécommunications</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <header class="entete-site">
@@ -35,7 +35,7 @@
           <h1>Youssef Allag</h1>
           <p class="sous-titre-accueil">Étudiant en BUT Réseaux et Télécommunications</p>
           <p class="introduction-accueil">
-            Je suis en première année de BUT R&T. Je construis progressivement
+            Je suis en deuxième année de BUT R&T. Je construis progressivement
             mes compétences en réseaux, systèmes, développement et cybersécurité.
           </p>
           <div class="actions-accueil">
@@ -45,7 +45,7 @@
           </div>
           <ul class="chiffres-cles">
             <li><strong>3</strong><span>compétences BUT documentées</span></li>
-            <li><strong>7</strong><span>projets accompagnés de preuves</span></li>
+            <li><strong>8</strong><span>projets accompagnés de preuves</span></li>
             <li><strong>Cyber</strong><span>objectif professionnel</span></li>
           </ul>
         </div>
@@ -66,7 +66,8 @@
           <p>
             En première année de BUT R&T, j'ai travaillé sur des topologies
             réseau, des services Debian, le traitement de données en Python,
-            des applications web et des systèmes connectés. Ce portfolio montre
+            des applications web et des systèmes connectés. En deuxième année, je développe
+            des applications communicantes, notamment une architecture client/serveur TCP. Ce portfolio montre
             les réalisations qui m'ont permis d'acquérir les compétences du BUT.
           </p>
         </article>
@@ -74,7 +75,7 @@
           <div class="element-chronologie actuel">
             <span>2025 - aujourd'hui</span>
             <h3>BUT Réseaux & Télécommunications</h3>
-            <p>IUT de Colmar · première année</p>
+            <p>IUT de Colmar · deuxième année</p>
           </div>
           <div class="element-chronologie">
             <span>Avant le BUT</span>
@@ -105,6 +106,7 @@
             <li>SAÉ2.01 : réseau segmenté et services Debian</li>
             <li>SAÉ Ludothèque : déploiement sur serveur</li>
             <li>WebRadio : connexion Wi-Fi et diagnostic</li>
+            <li><a href="#sae302">SAÉ3.02 : serveur Debian, VirtualBox et diagnostic TCP</a></li>
           </ul>
           <a href="competence-administrer.html">Voir les détails <span>↗</span></a>
         </article>
@@ -116,6 +118,7 @@
             <li>Câblage RJ45 : support physique et norme TIA-568B</li>
             <li>WebRadio : Wi-Fi, MQTT et diffusion audio</li>
             <li>Road Trip U17 : communication, support numérique et travail en équipe</li>
+            <li><a href="#sae302">SAÉ3.02 : cadrage et communication entre systèmes</a></li>
           </ul>
           <a href="competence-connecter.html">Voir les détails <span>↗</span></a>
         </article>
@@ -128,6 +131,7 @@
             <li>SAÉ1.05 : Python, JSON et PyQt</li>
             <li>SAÉ1.04 : architecture d'un site web</li>
             <li>WebRadio : programmation d'un ESP32</li>
+            <li><a href="#sae302">SAÉ3.02 : application TCP/JSON et PySide6</a></li>
           </ul>
           <a href="competence-programmer.html">Voir les détails <span>↗</span></a>
         </article>
@@ -143,6 +147,8 @@
           compétences acquises, difficultés, progression et éléments de preuve.
         </p>
       </div>
+
+      <div class="sae302-quick"><a class="bouton secondaire" href="#sae302">Découvrir ma dernière SAÉ · Carrefour intelligent ↗</a></div>
 
       <article id="reseau" class="fiche-projet">
         <header class="entete-fiche">
@@ -315,6 +321,27 @@
             <a href="assets/evidence/road-trip.pdf"><img src="assets/evidence/road-trip-slide.png" alt="Capture du diaporama Road Trip U17 dans le lecteur PDF"></a>
             <figcaption><strong>Preuve 07.</strong> Diaporama complet de neuf pages. Cliquer sur l'image pour ouvrir le PDF.</figcaption>
           </figure>
+        </div>
+      </article>
+      <article id="sae302" class="fiche-projet sae302">
+        <header class="entete-fiche">
+          <div><p class="numero-fiche">Projet 08 · SAÉ3.02 · BUT2 · Semestre 3 · 2026</p><h3>Carrefour intelligent : développer une application communicante</h3></div>
+          <div class="etiquettes-competences"><span>Programmer</span><span>Administrer</span><span>Connecter</span><span>AC23.03</span><span>AC23.05</span></div>
+        </header>
+        <ul class="etiquettes-preuves sae302-tech" aria-label="Technologies"><li>Python</li><li>TCP/IP</li><li>JSONL</li><li>Debian 13</li><li>VirtualBox</li><li>PySide6</li><li>QThread</li><li>MariaDB</li><li>GitHub</li></ul>
+        <div class="grille-fiche">
+          <div class="texte-fiche"><section><h4>Contexte du projet</h4><p>En groupe de trois (Jamais2sans3), nous avons développé une maquette 2D d’un carrefour à cinq branches pour simuler le passage prioritaire d’une ambulance. Notre objectif était de comparer son temps de trajet avec et sans priorité sur un même scénario, en séparant la simulation, les décisions de circulation et la sauvegarde des données. Nous avons abandonné l’idée initiale de plusieurs intersections en 3D pour un périmètre réalisable.</p></section><section><h4>Ma contribution personnelle</h4><p>Ma responsabilité portait sur la communication réseau, la stratégie de priorité et l’intégration des composants. Kerem était chargé de l’interface et du moteur de simulation ; Huy-Ming des scénarios S01 à S03, du schéma MariaDB et du module de persistance. Je me suis appuyé sur leurs modules sans m’attribuer leur réalisation.</p><ul class="sae302-files"><li><code>serveur_central.py</code><p>Serveur TCP sur Debian 13 : écoute sur le port 5000, traitement des messages, validation des états et du temps simulé, gestion des erreurs et des interruptions, transmission des événements au module MariaDB et relecture des résultats.</p></li><li><code>priorite_simple.py</code><p>Machine à états : demande de priorité, orange, tous rouges, vert Est-Ouest, puis retour au cycle normal. Les transitions tiennent compte du temps simulé, de la phase attendue et du dégagement de la zone centrale.</p></li><li><code>client_reseau.py</code><p>Connexion par socket, sérialisation JSON, envoi des états de circulation et application des ordres reçus. Le client exécute deux essais successifs SANS puis AVEC sur le même scénario.</p></li><li><code>interface_reseau.py</code><p>Adaptation de la fenêtre PySide6 de Kerem. QThread exécute le travail réseau à part ; les signaux Qt transmettent les images, les résultats et les erreurs. Les boutons permettent de lancer ou d’interrompre un essai sans bloquer la fenêtre.</p></li></ul></section><section><h4>Architecture et choix techniques</h4><div class="sae302-architecture"><div><strong>Windows 11</strong><span>Interface Qt + simulation et client</span></div><div><strong>TCP 5000</strong><span>JSON / UTF-8 / une ligne par message</span></div><div><strong>Debian 13</strong><span>Serveur + contrôleur de priorité</span></div><div><strong>MariaDB</strong><span>Scénarios, essais, événements et résultats</span></div></div><p>Le réseau privé Host-only de VirtualBox relie le client et le serveur ; NAT sert à l’accès Internet pour les installations. TCP transporte un flux fiable et ordonné ; JSON structure les champs et le saut de ligne délimite chaque message. Windows envoie les états du carrefour, Debian décide des phases en mode AVEC et confirme les événements après traitement par la base.</p><h4>Séquence de priorité (cas habituel)</h4><div class="sae302-flow" aria-label="Priority state sequence"><span>NORMAL</span><span>ORANGE</span><span>ROUGE</span><span>PRIORITE</span><span>RETOUR_ORANGE</span><span>RETOUR_ROUGE</span><span>NORMAL</span></div><p>Le passage au vert Est-Ouest dépend de la durée minimale de tous rouges et de la zone déclarée libre par la simulation. Si cet axe est déjà vert, la priorité peut commencer directement.</p><details class="sae302-code"><summary>Extrait réel : émission et réception JSON/TCP</summary><p>Extrait de Liaison.envoyer() dans client_reseau.py : encodage, délimitation, réponse et remontée des erreurs.</p><pre><code>texte = json.dumps(message, ensure_ascii=False, allow_nan=False) + &#x27;\n&#x27;
+self.sock.sendall(texte.encode(&#x27;utf-8&#x27;))
+
+reponse = self.fichier.readline()
+if not reponse:
+    raise ConnectionError(&#x27;Le serveur Debian a fermé la connexion.&#x27;)
+
+donnees = json.loads(reponse)
+if donnees.get(&#x27;type&#x27;) == &#x27;error&#x27;:
+    raise ValueError(&#x27;Erreur du serveur : &#x27; + donnees.get(&#x27;message&#x27;, &#x27;inconnue&#x27;))
+return donnees</code></pre></details></section><section><h4>Tests et résultats</h4><p>Les captures de référence du 15 novembre 2026 montrent les comparaisons TCP des trois scénarios, le résultat S01 dans l’interface et des essais enregistrés dans MariaDB, dont un essai interrompu. Le gain correspond à durée SANS moins durée AVEC.</p><div class="sae302-table-wrap"><table class="sae302-table"><caption>Résultats de référence en secondes simulées</caption><thead><tr><th scope="col">Scénario</th><th scope="col">Sans</th><th scope="col">Avec</th><th scope="col">Gain</th></tr></thead><tbody><tr><th scope="row">S01 · Ambulance seule</th><td>20,60</td><td>13,40</td><td>7,20</td></tr><tr><th scope="row">S02 · Trafic croisé</th><td>23,60</td><td>14,00</td><td>9,60</td></tr><tr><th scope="row">S03 · File de véhicules</th><td>24,95</td><td>17,75</td><td>7,20</td></tr></tbody></table></div><p>Les trois tests automatisés de tests_data/test_tcp_youssef.py couvrent S01, S02 et S03 avec un véritable serveur TCP local et une base SQLite temporaire. Ils ont été réexécutés avec succès lors de cette mise à jour du portfolio. Le script test_erreurs_tcp.py prévoit aussi des vérifications manuelles : ping/pong, type inconnu, scénario S99, JSON malformé et nouvelle connexion. Ces tests locaux ne remplacent pas une validation complète sur les machines de démonstration.</p></section><section class="acquisition"><h4>Acquisition des compétences</h4><p><strong>AC23.03 — Programmer une application client/serveur à l’aide d’un protocole réseau.</strong> J’ai travaillé sur TCP, sockets, JSONL, les types de messages et les réponses du serveur.</p><p><strong>AC23.05 — Accéder aux données depuis une application.</strong> Mon serveur utilise le module de persistance de Huy-Ming pour écrire les événements et relire les durées ; l’interface affiche les résultats.</p><p><strong>AC23.04 — Installer et administrer un système de gestion de données.</strong> J’ai travaillé sur le déploiement MariaDB sur Debian, le compte applicatif et la configuration privée, sans revendiquer la conception du schéma SQL.</p><p><strong>AC21.06 — Travailler en équipe.</strong> Intégration des modules, coordination sur GitHub, documentation et résolution des incompatibilités.</p><p><strong>AC22.05 — Questionner un cahier des charges R&amp;T.</strong> Adaptation du périmètre, choix d’un réseau privé et séparation des responsabilités.</p><p><a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf" target="_blank" rel="noopener noreferrer">Référentiel national du BUT R&amp;T (apprentissages critiques) ↗</a></p></section><section class="reflexion"><h4>Difficultés, méthode et progression</h4><p>La principale difficulté a été de relier des composants développés en parallèle. J’ai appris à distinguer un problème d’adresse IP ou de port TCP d’un problème de configuration MariaDB. Pour avancer, je vérifiais la connectivité (ipconfig, ip -br a, ping et Test-NetConnection), l’écoute du serveur, puis les messages et la sauvegarde SQL. La séparation des modules et l’usage des exceptions facilitent le diagnostic. J’ai aussi travaillé sur un guide d’installation et de dépannage pour reproduire le lancement Windows/Debian.</p></section><section><h4>Limites et perspectives</h4><p>La maquette reste pédagogique : un seul client est traité à la fois, le contrôle du carrefour libre est approximatif, et le protocole n’intègre ni authentification réseau ni chiffrement TLS. Les secondes mesurées sont simulées, pas des gains de temps réels sur la route. Une suite possible serait de renforcer les tests d’intégration, d’ajouter une authentification et de chiffrer les échanges.</p></section><section><h4>Utilisation de l’IA</h4><p>J’ai utilisé ChatGPT comme aide pour proposer et expliquer du code, comprendre les erreurs et préparer la documentation. Les suggestions nécessitent une adaptation au projet et des vérifications ; je ne présente pas le code assisté comme une réalisation entièrement sans IA. Cette démarche est cohérente avec l’IA-graphie du groupe.</p></section></div>
+          <div class="sae302-evidence"><figure class="carte-preuve paysage"><a href="assets/evidence/sae302-interface-reseau.png"><img loading="lazy" src="assets/evidence/sae302-interface-reseau.png" alt="Interface réseau, scénario S01 (15/11/2026). Le journal affiche les ordres du serveur et le gain de 7,20 s. Dessin et moteur de Kerem, intégration TCP de ma partie. L’IP de la maquette est masquée."></a><figcaption><strong>Preuve 08A.</strong> Interface réseau, scénario S01 (15/11/2026). Le journal affiche les ordres du serveur et le gain de 7,20 s. Dessin et moteur de Kerem, intégration TCP de ma partie. L’IP de la maquette est masquée.</figcaption></figure><figure class="carte-preuve paysage"><a href="assets/evidence/sae302-resultats-tcp.png"><img loading="lazy" src="assets/evidence/sae302-resultats-tcp.png" alt="Console Windows : résultats S01 à S03 et ordres de feux renvoyés par Debian (15/11/2026)."></a><figcaption><strong>Preuve 08B.</strong> Console Windows : résultats S01 à S03 et ordres de feux renvoyés par Debian (15/11/2026).</figcaption></figure><figure class="carte-preuve paysage"><a href="assets/evidence/sae302-mariadb.png"><img loading="lazy" src="assets/evidence/sae302-mariadb.png" alt="Contrôle SQL : modes, statuts et durées enregistrées dans la table trials (15/11/2026). Schéma réalisé par Huy-Ming."></a><figcaption><strong>Preuve 08C.</strong> Contrôle SQL : modes, statuts et durées enregistrées dans la table trials (15/11/2026). Schéma réalisé par Huy-Ming.</figcaption></figure><div class="preuves-liees"><a href="https://github.com/KeremRT/sae302_jamais2sans3" target="_blank" rel="noopener noreferrer">Dépôt GitHub du groupe ↗</a></div></div>
         </div>
       </article>
     </section>
