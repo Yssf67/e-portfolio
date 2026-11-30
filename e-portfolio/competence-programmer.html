@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programmer - Youssef Allag</title>
+  <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body class="page-detail">
+  <header class="entete-site">
+    <a class="marque" href="index.html#accueil"><span class="sigle-marque">YA</span><span>Youssef Allag</span></a>
+    <nav class="navigation-principale" aria-label="Navigation principale">
+      <a href="index.html#profil">Profil</a>
+      <a href="index.html#competences">Compétences</a>
+      <a href="index.html#projets">Projets</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <a class="retour-portfolio" href="index.html#competences">← Retour aux compétences</a>
+    <section class="hero-competence">
+      <p class="surtitre">Compétence 03</p>
+      <h1>Programmer</h1>
+      <p>Cette compétence regroupe les projets où j'ai créé, modifié ou compris des programmes, sites web et applications utiles aux R&T.</p>
+    </section>
+
+    <div class="grille-detail-competence">
+      <article class="bloc-sae">
+        <h2>SAÉ3.02 - Carrefour intelligent (BUT2)</h2>
+        <p>Le projet Carrefour intelligent associe Python, sockets TCP, JSON, un contrôleur de feux et une interface Qt pilotée en réseau.</p>
+        <h3>Ce que cette SAÉ m’a permis de travailler</h3>
+        <ul><li>AC23.03 : programmer une application client/serveur avec TCP et JSONL ; gérer les réponses, exceptions et interruptions.</li><li>AC23.05 : transmettre les événements à la base via le serveur et récupérer les résultats dans l’interface.</li><li>Structurer une machine à états de priorité et utiliser QThread et les signaux Qt pour séparer calcul et affichage.</li><li>Tester S01, S02 et S03 et documenter les limites de la maquette.</li></ul>
+        <div class="preuves-liees">
+          <a href="index.html#sae302">Voir la fiche complète</a>
+          <a href="assets/evidence/sae302-interface-reseau.png">Preuve interface TCP</a>
+          <a href="assets/evidence/sae302-resultats-tcp.png">Preuve résultats TCP</a>
+          <a href="assets/evidence/sae302-mariadb.png">Preuve persistance SQL</a>
+        </div>
+      </article>
+
+      <article class="bloc-sae">
+        <h2>Application web de gestion d'une ludothèque</h2>
+        <p>Ce projet Django/MariaDB est mon projet principal pour la compétence programmer. Ma partie montre surtout la conception de la base, le schéma relationnel, les contraintes SQL et l'intégration de MariaDB dans l'application.</p>
+        <h3>Ce que cette SAÉ m'a permis d'acquérir</h3>
+        <ul>
+          <li>Définir une structure relationnelle cohérente pour les jeux, auteurs, catégories, joueurs, commentaires et listes.</li>
+          <li>Mettre en place des clés primaires, clés étrangères, contraintes d'unicité et contraintes <code>CHECK</code>.</li>
+          <li>Comprendre l'architecture d'une application web.</li>
+          <li>Travailler avec une base MariaDB et contrôler sa structure avec des requêtes SQL.</li>
+        </ul>
+        <div class="preuves-liees">
+          <a href="index.html#ludotheque">Voir la fiche complète</a>
+          <a href="assets/evidence/ludotheque-sql-schema.png">Preuve schéma SQL</a>
+          <a href="assets/evidence/ludotheque-sql-controles.png">Preuve contrôles SQL</a>
+          <a href="assets/evidence/ludotheque-sql-resultat.png">Preuve résultat SQL</a>
+        </div>
+      </article>
+
+      <article class="bloc-sae">
+        <h2>SAÉ1.05 - Traiter et visualiser des données</h2>
+        <p>Ce projet Python analyse des fichiers, trie les données, exporte en JSON et affiche les résultats dans une interface PyQt.</p>
+        <h3>Ce que cette SAÉ m'a permis d'acquérir</h3>
+        <ul>
+          <li>Découper un besoin en fonctions.</li>
+          <li>Utiliser Python pour parcourir, trier et filtrer des données.</li>
+          <li>Faire communiquer une analyse avec une interface graphique.</li>
+        </ul>
+        <div class="preuves-liees">
+          <a href="index.html#sae105">Voir la fiche complète</a>
+          <a href="assets/evidence/sae105-analysis.png">Preuve code</a>
+          <a href="assets/evidence/sae105-interface.png">Preuve interface</a>
+        </div>
+      </article>
+
+      <article class="bloc-sae">
+        <h2>SAÉ1.04 - Se présenter sur Internet</h2>
+        <p>Ce projet m'a appris à structurer une page en HTML, séparer la mise en forme en CSS et publier une première identité numérique.</p>
+        <h3>Ce que cette SAÉ m'a permis d'acquérir</h3>
+        <ul>
+          <li>Construire un site statique en HTML/CSS.</li>
+          <li>Organiser des contenus et une navigation.</li>
+          <li>Comparer une première version de portfolio avec une version plus professionnelle.</li>
+        </ul>
+        <div class="preuves-liees">
+          <a href="index.html#sae104">Voir la fiche complète</a>
+          <a href="assets/sites/sae104/index.html">Site SAÉ1.04</a>
+        </div>
+      </article>
+
+      <article class="bloc-sae">
+        <h2>WebRadio connectée</h2>
+        <p>Le programme ESP32 de la WebRadio relie du code embarqué, des commandes MQTT, le Wi-Fi et le module audio.</p>
+        <h3>Ce que ce projet m'a permis d'acquérir</h3>
+        <ul>
+          <li>Lire et modifier un programme embarqué.</li>
+          <li>Structurer des commandes et des retours d'état.</li>
+          <li>Diagnostiquer un système avec les traces série.</li>
+        </ul>
+        <div class="preuves-liees">
+          <a href="index.html#webradio">Voir la fiche complète</a>
+          <a href="assets/evidence/webradio-mqtt.png">Preuve code</a>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
